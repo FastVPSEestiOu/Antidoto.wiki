@@ -3,7 +3,9 @@
 
 
 1. Запуск в многопоточном режиме через демона ClamD:
-`clamdscan --multiscan --fdpass /usr`
+````bash
+clamdscan --multiscan --fdpass /usr
+```
 
 Результаты:
 ```bash
