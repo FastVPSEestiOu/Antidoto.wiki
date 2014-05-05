@@ -1,4 +1,4 @@
-### Запуск в многопоточном режиме через демона ClamD:
+### Запуск в многопоточном режиме через демона ClamD
 ````bash
 clamdscan --multiscan --fdpass /usr
 ```
@@ -17,7 +17,7 @@ Infected files: 3
 Total errors: 2
 Time: 34.176 sec (0 m 34 s)
 ```
-### Запуск в однопоточном режиме через демона Clamd:
+### Запуск в однопоточном режиме через демона Clamd
 ```bash
 clamdscan  --fdpass /usr
 ```
@@ -34,6 +34,8 @@ Infected files: 3
 Total errors: 2
 Time: 191.848 sec (3 m 11 s)
 ```
+
+### Запуск через clamscan без демона ClamD
 
 Тестовое окружение:
 
