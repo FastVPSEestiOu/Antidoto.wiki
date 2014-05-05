@@ -37,6 +37,31 @@ Time: 191.848 sec (3 m 11 s)
 
 ### Запуск через clamscan без демона ClamD
 
+```bash
+clamscan -r -i /usr
+```
+
+```bash
+/usr/share/myspell/pbot_put_by_odintsov_for_testing_maldet.txt: PHP.Bot FOUND
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3348835
+Engine version: 0.98.1
+Scanned directories: 21372
+Scanned files: 110721
+Infected files: 1
+Data scanned: 3229.88 MB
+Data read: 3019.08 MB (ratio 1.07:1)
+Time: 215.018 sec (3 m 35 s)
+```
+
+Итоги:
+```bash
+Параллельное сканирование через демона ClamAV: 34.176 sec
+Однопоточное сканирование через демона ClamAV: 191.848 sec
+Сканирование через ClamScan: 215.018 sec
+```
+
 Тестовое окружение:
 
 Объем данных:
