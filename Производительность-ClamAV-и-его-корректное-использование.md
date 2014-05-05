@@ -1,4 +1,3 @@
-
 ### Запуск в многопоточном режиме через демона ClamD:
 ````bash
 clamdscan --multiscan --fdpass /usr
@@ -21,6 +20,9 @@ Time: 34.176 sec (0 m 34 s)
 ### Запуск в однопоточном режиме через демона Clamd:
 ```bash
 clamdscan  --fdpass /usr
+```
+
+```bash
 /usr/share/myspell/pbot_put_by_odintsov_for_testing_maldet.txt: PHP.Bot FOUND
 WARNING: /usr/local/maldetect.bk212490/hexfifo: Not supported file type
 WARNING: /usr/local/maldetect/hexfifo: Not supported file type
