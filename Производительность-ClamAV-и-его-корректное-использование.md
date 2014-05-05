@@ -85,3 +85,11 @@ freshclam
 /etc/init.c/clamd start
 chkconfig clamd on
 ```
+
+Установка на Debian:
+```bash
+apt-get update
+apt-get install clamav clamav-daemon
+freshclam
+/etc/init.d/clamav-daemon start
+```
