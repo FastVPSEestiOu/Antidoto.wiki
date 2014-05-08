@@ -12,3 +12,9 @@
 * sshd_32_bit_fake_from_2453 0c0dc04b427e8e2bf90fcc4e6dc6cbc9 [0/52](https://www.virustotal.com/ru/file/9f04ecde9d0eb805b11cc1ac33afd7a2b7a96674eceb924fc7b046d4ce434628/analysis/)
 * virus_from_43165 a6752df85f35e6adcfa724eb5e15f6d0 [1/52](https://www.virustotal.com/ru/file/71b4dc80275298d11904a082102ed5aee584651370d7c744f20822f9dcb0f79a/analysis/1399549338/) Только Kaspersky, после нашего репорта
 * named_bitcoin_virus 99ca61919f5afbdb3c0e07c30fad5bb1 [9/52](https://www.virustotal.com/ru/file/ab5dbecbb235436a92f8d2b1171a3c88b8035032ebfc63fb687a17e6da590296/analysis/)
+
+### Итого, 14 типов подтвержденно зловредного ПО:
+* 6 из них не определяются никаким антивирусным ПО
+* 3 определяются антивирусом Касперского только после получения багрепорта от нас
+* 1 определяется только антивирусом Avast
+* 4 типа зловредного ПО определяются более чем одним антивирусом. 
