@@ -9,6 +9,6 @@
 * ps_virus_ct_6205 21f9a5ee8af73d2156333a654130f3f8 [1/49](https://www.virustotal.com/ru/file/88df86e0d9a195960c357f7f97c55a4a8aa85c5599e035328812e2a82b3a10b6/analysis/) Kaspersky, после нашего репорта.
 * sfewfesfs f9ad37bc11a4f5249b660cacadd14ad3 [3/52](https://www.virustotal.com/ru/file/50e3c0c9f6827aa3b6a8922e7b5d892fe69cb542af4d5c0f745f6ea92afe3f02/analysis/) Avast, Gdata, Qihoo-360	 
 * sfewfesfsh 9b6283e656f276c15f14b5f2532d24d2 [5/52](https://www.virustotal.com/ru/file/71ffe17d5fcb1ba957dffa81ca0e2a4b59739d382d33b553cc94464b785cf5ee/analysis/) DrWeb, Kaspersky, Qihoo-360, TrendMicro-HouseCall, ViRobot
-* sshd_32_bit_fake_from_2453 0c0dc04b427e8e2bf90fcc4e6dc6cbc9
-* virus_from_43165 a6752df85f35e6adcfa724eb5e15f6d0
+* sshd_32_bit_fake_from_2453 0c0dc04b427e8e2bf90fcc4e6dc6cbc9 [0/52](https://www.virustotal.com/ru/file/9f04ecde9d0eb805b11cc1ac33afd7a2b7a96674eceb924fc7b046d4ce434628/analysis/)
+* virus_from_43165 a6752df85f35e6adcfa724eb5e15f6d0 [1/52](https://www.virustotal.com/ru/file/71b4dc80275298d11904a082102ed5aee584651370d7c744f20822f9dcb0f79a/analysis/1399549338/) Только Kaspersky, после нашего репорта
 * named_bitcoin_virus 99ca61919f5afbdb3c0e07c30fad5bb1 [9/52](https://www.virustotal.com/ru/file/ab5dbecbb235436a92f8d2b1171a3c88b8035032ebfc63fb687a17e6da590296/analysis/)
