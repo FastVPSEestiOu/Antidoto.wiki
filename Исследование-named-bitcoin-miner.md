@@ -38,4 +38,4 @@ ldd /root/named_bitcoin_virus
 -rwxr-xr-x   1 pavel_odintsov  staff  592464 28 апр 17:14 named_bitcoin_virus
 ```
 
-
+Определяемость на 8 мая 2014 - [9 из 52](https://www.virustotal.com/ru/file/ab5dbecbb235436a92f8d2b1171a3c88b8035032ebfc63fb687a17e6da590296/analysis/)
