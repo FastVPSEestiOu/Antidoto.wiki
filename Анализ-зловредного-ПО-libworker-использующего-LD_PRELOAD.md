@@ -15,6 +15,8 @@ lrwxrwxrwx   1 admin admin 0 Apr 30 16:34 exe -> /usr/bin/host
 admin     5933  9.4  1.2 1037152 15504 ?       Ssl  02:48  78:57 /usr/bin/host
 ```
 
+Сетевые соединения:
+```bash
 netstat -apnt|grep host
 tcp        0      0 xx.xx.xx.xx:37148     92.43.19.151:80         ESTABLISHED 5933/host       
 tcp        0      1 xx.xx.xx.xx:58853     123.30.145.35:80        SYN_SENT    5933/host       
@@ -31,8 +33,9 @@ tcp        0    333 xx.xx.xx.xx:51841     112.78.2.137:80         ESTABLISHED 59
 tcp        0     67 xx.xx.xx.xx:37356     62.149.128.163:80       ESTABLISHED 5933/host       
 tcp        0     64 xx.xx.xx.xx:36451     125.212.216.53:80       ESTABLISHED 5933/host       
 tcp        0      0 xx.xx.xx.xx:39607     123.30.145.36:80        ESTABLISHED 5933/host       
-    
 ...
+```
+
 
 Обнаружение:
 ```bash
